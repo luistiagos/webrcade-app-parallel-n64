@@ -8,7 +8,6 @@ import {
   achievements,
   AchievementsScreen,
   CustomPauseScreen,
-  EditorScreen,
   EmojiEventsWhiteImage,
   GamepadWhiteImage,
   KeyboardWhiteImage,
@@ -19,6 +18,7 @@ import {
   SaveWhiteImage,
   SettingsAppWhiteImage,
   TEXT_IDS,
+  ViewControlsEditor,
 } from '@webrcade/app-common';
 
 export class N64PauseScreen extends Component {
@@ -150,7 +150,7 @@ export class N64PauseScreen extends Component {
           />
         ) : null}
         {mode === ModeEnum.CONTROLS ? (
-          <EditorScreen
+          <ViewControlsEditor
             onClose={closeCallback}
             tabs={[
               {
